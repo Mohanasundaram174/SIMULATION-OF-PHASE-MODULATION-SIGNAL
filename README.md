@@ -5,7 +5,7 @@ To write a program for Phase Modulation and Demodulation using SCILAB and to obs
 and measure the frequency deviation and the modulation index of FM. 
 # EQUIPMENTS REQUIRED 
  Computer with i3 Processor 
- SCI LAB
+ SCI LAB 
 # THEORY
 Phase modulation is a type of modulation in which the phase of the high frequency (carrier) is varied in accordance with the instantaneous value of the modulating signal. The amplitude and frequency of the carrier signal remain constant, while its phase changes according to the modulating signal.
 # PHASE DEVIATION Δθ AND MODULATION INDEX mp:
